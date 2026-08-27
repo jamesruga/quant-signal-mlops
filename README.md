@@ -45,7 +45,6 @@ The visual below reflects the classifier's performance matrix and is updated dyn
 * **Automated MLOps Pipeline:** Headless model training and evaluation triggered on a daily schedule (`0 21 * * *` UTC).
 * **Feature Engineering:** Simulates key quantitative trading indicators including RSI, Moving Average Ratios, Volatility metrics, and Volume Delta.
 * **DevSecOps Integration:** Configured with Fine-Grained Personal Access Tokens using strict Principle of Least Privilege (`contents: write`).
-* **Automated Attribution:** Cloud commits automatically linked to `jamesruga07@gmail.com` to maintain contribution graph tracking.
 
 ---
 
